@@ -42,7 +42,7 @@
     "@types/yauzl": "^3.4.0",
     "@vitejs/plugin-react": "^5.2.0",
     "@vitest/coverage-v8": "^5.1.2",
-    "autoprefixer": "^10.7.0",
+    "autoprefixer": "^10.7.1",
     "electron": "^45.6.1",
     "electron-builder": "^26.18.0",
     "electron-vite": "^6.0.0",
