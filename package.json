@@ -57,6 +57,6 @@
     "typescript": "^7.1.2",
     "vitest": "^5.1.2",
     "zero-http": "^0.8.7",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   }
 }
